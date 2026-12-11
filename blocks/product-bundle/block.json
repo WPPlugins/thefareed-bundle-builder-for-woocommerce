@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tf-bundles/product-bundle",
+	"version": "1.0.0",
+	"title": "Product Bundle",
+	"category": "woocommerce",
+	"icon": "archive",
+	"description": "Show a product bundle, or a \"Frequently bought together\" box, anywhere on your site.",
+	"keywords": [ "bundle", "mix and match", "bought together", "woocommerce" ],
+	"textdomain": "thefareed-bundle-builder-for-woocommerce",
+	"attributes": {
+		"display": { "type": "string", "default": "bundle", "enum": [ "bundle", "fbt" ] },
+		"productId": { "type": "number", "default": 0 },
+		"layout": { "type": "string", "default": "" },
+		"buttonStyle": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" },
+		"primary": { "type": "string", "default": "" },
+		"secondary": { "type": "string", "default": "" },
+		"showImages": { "type": "string", "default": "" },
+		"showSavings": { "type": "string", "default": "" },
+		"showTitle": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "tf-bundles-frontend"
+}
